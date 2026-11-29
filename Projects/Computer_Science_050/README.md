@@ -1,7 +1,7 @@
 # Computer Science 050 — Introductory Teaching Project
 
 **Project status:** **In Progress** · **Activity:** Active (teaching and curriculum development).  
-**Course plan:** 20 weeks, ages 10 and up (including adults), with two hours of instruction and an optional third-hour computer lab.  
+**Course plan:** 20 weeks, ages 10 and up (currently children; separate adult course under consideration), with two hours of instruction and an optional third-hour computer lab.  
 **Teaching began:** October 2026.
 
 ## Why I'm Teaching This
@@ -22,12 +22,13 @@ I'm responsible for reviewing the lessons and teaching the class. AI helps me pr
 |---|---|
 | Weeks 1–3 | Foundations, algorithms, input → processing → output, and instructor-led Scratch examples |
 | Week 4 | Connect Scratch concepts to Python |
-| Weeks 5–17 | Python and other computer-science ideas, revisiting earlier lessons |
+| Week 5 | Informal review and retention check |
+| Weeks 6–17 | Gradual Python progression alongside Scratch as needed, revisiting earlier lessons |
 | Weeks 18–20 | Final project, review, and presentation |
 
 Students will meet ideas more than once, with time to practice and build on what they already know. We'll also connect each week's topic to AI, including why its answers should be checked rather than accepted automatically.
 
-The optional third hour is for practice, experiments, questions, and extra help. Adults who want more programming practice can join. All required instruction stays in the first two hours; I use the extra time when it fits the group rather than treating it as mandatory. In Week 1, we used some optional time, mainly for AI art exploration. In Week 2, we skipped the extra hour after nearly two hours of Scratch because the students were getting tired.
+The optional third hour is for practice, experiments, questions, and extra help. The current class is focused on children. All required instruction stays in the first two hours; I use the extra time when it fits the group rather than treating it as mandatory. In Week 1, we used some optional time, mainly for AI art exploration. In Week 2, we skipped the extra hour after nearly two hours of Scratch because the students were getting tired.
 
 ## Teaching in Practice
 
@@ -40,6 +41,8 @@ The weekly teaching records hold attendance, what we covered, activities that ca
 - [Week 1 Teaching Record](Week_1_Teaching_Record.md) — classroom account and reflections.
 
 - [Week 2 Teaching Record](Week_2_Teaching_Record.md) — classroom account and reflections.
+- [Week 3 Teaching Record](Week_3_Teaching_Record.md) — discussion-based lesson and deferred activity.
+- [Week 4 Teaching Record](Week_4_Teaching_Record.md) — paper programming, debugging, language matching, and evidence-based guessing.
 - [Parent Syllabus](Parent_Syllabus.md) — the 20-week plan shared with parents.
 - [Decision Records](ADRs/) — why I chose to teach the foundations instead of focusing only on AI tools.
 - [Curriculum and Teaching Approach](Curriculum_and_Teaching_Approach.md) — the learning sequence, teaching methods, and reasons for those choices.
