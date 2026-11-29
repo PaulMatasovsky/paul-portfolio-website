@@ -5,7 +5,7 @@
 
 ## Who I'm Teaching
 
-Computer Science 050 is for beginners ages 10 and up, including teenagers and adults. I want the explanations to be simple enough for a ten-year-old to follow, but I also want older students to have room to ask more involved questions.
+Computer Science 050 was originally designed for beginners ages 10 and up, including teenagers and adults. The current class focuses on children; a separate adult course is under consideration. I want the explanations to be simple enough for a ten-year-old to follow, but I also want older students to have room to ask more involved questions.
 
 The plan is **20 weekly meetings**, each with **two hours of required instruction** and an **optional third-hour lab**. The syllabus that went to parents is a stable reference; I won't change it quietly every time I revise a lesson.
 
@@ -25,7 +25,9 @@ The plan is **20 weekly meetings**, each with **two hours of required instructio
 
 **Week 4: Moving from Scratch to Python.** Compare ideas students already know with pseudocode and written Python.
 
-**Weeks 5–17: Building Python skills.** Return to variables, operators, conditions, loops, functions, and related ideas in different ways. I also want students to get age-appropriate introductions to topics such as how computers communicate, without turning those into advanced technical lessons.
+**Week 5: Informal review.** Check retention and adjust pacing.
+
+**Weeks 6–17: Building Python skills.** Continue Scratch alongside Python until students are ready. Return to variables, operators, conditions, loops, functions, and related ideas in different ways. I also want students to get age-appropriate introductions to topics such as how computers communicate, without turning those into advanced technical lessons.
 
 **Weeks 18–20: Putting it together.** Students plan and build a final project, then explain what they made and reflect on what they learned. This takes the place of a traditional final exam.
 
@@ -51,8 +53,8 @@ The reason for teaching computer-science foundations alongside AI, including alt
 
 Scratch lets students see instructions as blocks before they have to worry about typed syntax. Python gives them a way to build on that knowledge in a more conventional programming language.
 
-I chose to keep revisiting concepts because students in a mixed-age class won't all be ready for the same thing at the same time. The optional lab gives students who want more practice or have deeper questions a place to do that without making it part of the required two hours.
+I chose to keep revisiting concepts because students in a class won't all be ready for the same thing at the same time. The optional lab gives students who want more practice or have deeper questions a place to do that without making it part of the required two hours.
 
 Robotics is used for examples only; no physical robot or robotics programming is required.
 
-These are my **teaching plans**, not proof that the approach has been independently validated or that students have completed a working Adventure World game or Python project. I still need to document what happens during actual classes.
+These are my **teaching plans**, not proof that the approach has been independently validated or that students have completed a working Adventure World game or Python project. Actual delivery is documented separately in the weekly teaching records linked from the README.
