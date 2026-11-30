@@ -7,5 +7,6 @@ These are the main decisions behind this project. AI drafts each record after in
 | [ADR-000](ADR-000.md) | Clean the data offline in LibreOffice Calc | Accepted |
 | [ADR-001](ADR-001.md) | Use Supabase as a stand-in for the practice's new system | Accepted |
 | [ADR-002](ADR-002.md) | Hold fixable records instead of rejecting them | Accepted |
+| [ADR-003](ADR-003.md) | Build the templates in Google Sheets for now | Accepted |
 
-Still to record: building the templates in Google Sheets for now, and making this one connected project.
+Still to record: making this one connected project.
