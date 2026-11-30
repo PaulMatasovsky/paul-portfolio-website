@@ -8,5 +8,4 @@ These are the main decisions behind this project. AI drafts each record after in
 | [ADR-001](ADR-001.md) | Use Supabase as a stand-in for the practice's new system | Accepted |
 | [ADR-002](ADR-002.md) | Hold fixable records instead of rejecting them | Accepted |
 | [ADR-003](ADR-003.md) | Build the templates in Google Sheets for now | Accepted |
-
-Still to record: making this one connected project.
+| [ADR-004](ADR-004.md) | Make this one connected project, built in stages | Accepted |
