@@ -17,7 +17,7 @@ This is where the projects stand right now. Each project has its own documentati
 | SQL Refresher — Inventory Data Checks — **AI-led** | Small SQLite practice project using fictional inventory data; no database or queries implemented yet. On hold while I practice SQL in the Practice Data Migration project. | **In Progress · Paused** | [SQL Refresher](Projects/SQL_Refresher/) |
 | Computer Science 050 teaching course | Introductory computer science curriculum and teaching, with weekly instructor teaching records. AI-led curriculum; human-led classroom instruction. | **In Progress · Active** | [Teaching project](Projects/Computer_Science_050/) |
 | QA Toolkit | Draft website QA checklists, test cases, and templates. I have not completed a verified hands-on audit yet. | **In Progress · Active** | [QA Toolkit repository](https://github.com/PaulMatasovsky/qa-toolkit) and [QA audit results](Projects/QA_Audits/) |
-| Computer Helper (Windows + macOS) — **AI-led** | Local help assistant with a modular design, offline reference notes, and untested Python starter code. | **In Progress · Active** | [Computer Helper project](Projects/Computer_Helper/) |
+| Computer Helper (Windows + macOS) — **AI-led** | Local help assistant with a modular design, offline reference notes, and untested Python starter code. On hold while I focus on the Practice Data Migration project. | **In Progress · Paused** | [Computer Helper project](Projects/Computer_Helper/) |
 | Portfolio website — **AI-led** | Live WordPress/Divi site, now Website 2.5 (published November 14, 2026). AI-led visual design and documentation; human-led content and structure. | **In Progress · Active** | [Live website](https://paulmatasovsky.com/), [decision records](Documentation/ADRs/), and [who did what](Documentation/AI_Collaboration_and_Authorship.md) |
 
 I use five workflow stages: **Not Started**, **In Progress**, **Testing / Debugging**, **Blocked**, and **Complete**. An optional activity label—**Active**, **Paused**, or **Maintenance**—shows whether I'm currently working on the project. These are descriptions of the work, not percentages.
@@ -50,7 +50,7 @@ That moves the website back under AI-led. The [authorship breakdown](Documentati
 
 I keep [decision records](Documentation/ADRs/) for important choices and a [project journal](Documentation/Journal/) for what I learned. Each project has its own technical notes and evidence.
 
-I follow these [GitHub writing principles](Documentation/GitHub_Writing_Principles.md): use plain language, practice Shibumi, and keep the AI disclosure and project status accurate. AI helped draft some retrospective documentation, and I've identified that work where it appears.
+I follow these [GitHub writing principles](Documentation/GitHub_Writing_Principles.md): use plain language, practice Shibumi, and keep the AI disclosure and project status accurate. AI drafts most of the documentation after interviewing me, as [ADR-002](Documentation/ADRs/ADR-002.md) describes; the decisions are mine, and each document says what AI did. My journal is in my own words.
 
 ## AI Transparency
 
@@ -58,7 +58,6 @@ I use AI across my portfolio projects. The ETL workbook and the Practice Data Mi
 
 ## Next Steps
 
-- Write ADR-002 on handing the visual design to AI.
 - Keep the website's project descriptions and GitHub evidence consistent.
 - Carry out and document a hands-on QA audit of the redesigned site.
 - Continue to publish selected teaching materials and dated classroom evidence as I get time.
