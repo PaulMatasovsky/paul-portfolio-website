@@ -47,9 +47,11 @@ This project grows in stages, so it stays one story instead of several small pro
 
 1. **Spreadsheet migration (now).** Clean both files in the templates and load them into Supabase. Appointments template: Steps 1–3 are built, so every row is cleaned, trimmed and formatted to the business rules; Step 4 (deciding which rows are flagged and which pass through) is next. Clients template: Step 1 is built, and Step 2 (cleaning) has just started. Clients load first, since every appointment needs its client.
 2. **SQL validation (next).** Queries that prove the load worked: row counts reconcile, no duplicates, no orphaned appointments.
-3. **Issue tracking (starting now).** Each problem I hit gets logged as a ServiceNow ticket, with work notes and how I verified the fix. Stubborn ones become knowledge articles.
-4. **Python rebuild (planned).** The same migration in Python with pandas, so it runs without manual steps. Its results must match the spreadsheet version.
-5. **RPA (later).** The end goal is a migration an RPA bot can run from start to finish. This stage waits until the others are done.
+3. **API checks (next).** Postman tests against Supabase's REST API: counts match the database, a removed record returns nothing, and a request without the key is refused. Saved as a collection in this repo.
+4. **Issue tracking (starting now).** Each problem I hit gets logged as a ServiceNow ticket, with work notes and how I verified the fix. Stubborn ones become knowledge articles.
+5. **Claims out (planned).** Parse AI-generated 837P claim files to JSON, flatten them to CSV, and reconcile them against completed appointments: the claim count matches billable visits, and the dollars match. It's a simplified 837P, and what's left out is documented.
+6. **Python rebuild (planned).** The same migration in Python with pandas, so it runs without manual steps. Its results must match the spreadsheet version.
+7. **RPA (later).** The end goal is a migration an RPA bot can run from start to finish. This stage waits until the others are done.
 
 Along the way: .xlsx downloads of the finished templates, test results and screenshots, decision records, and what I learned.
 
