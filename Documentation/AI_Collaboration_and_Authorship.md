@@ -40,7 +40,7 @@ The structure of the site, the choice of projects, and what each page says are m
 
 The way the site looks in 2.5 is not my design. I can explain the choices, but I did not make them. The stylesheet is not my code.
 
-Most of the documentation in this repository's `Documentation` folder was drafted by AI from my decisions. The ADRs are the exception: I write those myself, as [ADR-000](ADRs/ADR-000.md) requires.
+Most of the documentation in this repository, ADRs included, is drafted by AI after it interviews me, as [ADR-002](ADRs/ADR-002.md) describes. The decisions and reasoning are mine, and I approve every draft. My journal is in my own words, and so are the earlier ADRs I wrote myself.
 
 ## Known Limits
 
