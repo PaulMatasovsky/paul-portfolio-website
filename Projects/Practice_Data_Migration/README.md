@@ -45,7 +45,7 @@ Each of these needs the practice's sign-off, so I've left them out rather than g
 
 This project grows in stages, so it stays one story instead of several small projects.
 
-1. **Spreadsheet migration (now).** Clean both files in the templates and load them into Supabase. Appointments template: Steps 1–3 are built, so every row is cleaned, trimmed and formatted to the business rules; Step 4 (deciding which rows are flagged and which pass through) is next. Clients template: Step 2 (cleaning) logic is built; Steps 3–4 are next. Clients load first, since every appointment needs its client.
+1. **Spreadsheet migration (now).** Clean both files in the templates and load them into Supabase. Appointments template: Steps 1–3 are built, so every row is cleaned, trimmed and formatted to the business rules; Step 4 (deciding which rows are flagged and which pass through) is next. Clients template: Step 1 is built, and Step 2 (cleaning) has just started. Clients load first, since every appointment needs its client.
 2. **SQL validation (next).** Queries that prove the load worked: row counts reconcile, no duplicates, no orphaned appointments.
 3. **Issue tracking (starting now).** Each problem I hit gets logged as a ServiceNow ticket, with work notes and how I verified the fix. Stubborn ones become knowledge articles.
 4. **Python rebuild (planned).** The same migration in Python with pandas, so it runs without manual steps. Its results must match the spreadsheet version.
