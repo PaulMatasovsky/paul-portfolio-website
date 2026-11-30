@@ -5,13 +5,13 @@
 
 ## Why I'm building it
 
-I started thinking about this after helping a family member who was having trouble keeping track of passwords. Organizing those passwords helped with one problem, but it didn't help him figure out where things were or what to do next on his computer.
+I started thinking about this after helping a family member who was having trouble keeping track of passwords. Organizing those passwords helped with one problem, but it didn't help them figure out where things were or what to do next.
 
-I want to build one place where he can ask for help without having to learn a new collection of programs. I'd like to offer the same kind of help on a Mac for another family member.
+I want to build one place where they can ask for help without having to learn a new collection of programs. I'd like to offer the same kind of help on a Mac for another family member.
 
 The assistant should explain things in plain English, one step at a time. Typing comes first, with voice as an option if the computers can handle it well.
 
-For my uncle, the first priorities are finding documents that didn't land in Downloads, helping him get oriented when Windows gets confusing, and working with the LibreOffice program he uses to type letters. I've put the actual situations into [everyday task examples](Uncle_Use_Cases_and_Conversation_Tests.md).
+For the Windows user, the first priorities are finding documents that didn't land in Downloads, getting oriented when Windows gets confusing, and working with the LibreOffice program they use to type letters. I've put the actual situations into [everyday task examples](Everyday_Tasks_and_Conversation_Tests.md).
 
 ## The plan
 
@@ -29,7 +29,7 @@ The first model to test is Llama 3.2 3B. I'll compare it with others rather than
 
 I've worked through the requirements and security limits and added a [Python starter](prototype/). It contains terminal chat and a simple offline knowledge lookup. **I haven't run it on either family computer or tested it with users.** The file-search, screen, browser, voice, and operating-system specialists are still plans.
 
-My uncle's Windows PC has an i5-8500, 16 GB of RAM, and integrated Intel graphics. I believe it's an OptiPlex 5070 Small Form Factor, but I still need to confirm that. My mother's Mac mini is newer; I haven't checked its chip or memory yet. I'm holding off on buying RAM or a graphics card until we have performance results.
+The Windows PC is a small-form-factor desktop with an 8th-generation Core i5, 16 GB of RAM, and integrated Intel graphics. The Mac is a newer Mac mini; I haven't checked its chip or memory yet. I'm holding off on buying RAM or a graphics card until we have performance results.
 
 The next step is to run the prototype with Ollama, test its answers and memory use, and then add a tightly limited file-search specialist.
 
@@ -38,7 +38,7 @@ The next step is to run the prototype with Ollama, test its answers and memory u
 | Document | What it's for |
 | --- | --- |
 | [Requirements](Product_Requirements.md) | What the helper needs to do |
-| [Uncle's everyday tasks](Uncle_Use_Cases_and_Conversation_Tests.md) | Real problems and proposed conversation tests |
+| [Everyday tasks](Everyday_Tasks_and_Conversation_Tests.md) | Real problems and proposed conversation tests |
 | [Architecture](Architecture.md) | How the parts fit together |
 | [Security and privacy](Security_and_Privacy.md) | What it can and cannot do |
 | [Roadmap and tests](Roadmap_and_Test_Plan.md) | Build order and evidence |

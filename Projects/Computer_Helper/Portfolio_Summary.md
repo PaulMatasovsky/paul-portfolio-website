@@ -2,7 +2,7 @@
 
 **AI-led project** · In progress; starter code has not been tested · Updated October 28, 2026
 
-I started this project after realizing that organizing someone's passwords didn't solve the bigger problem: he still needed help using his computer.
+I started this project after realizing that organizing someone's passwords didn't solve the bigger problem: they still needed help using their computer.
 
 I'm working toward one simple assistant for Windows and macOS that can answer questions and walk someone through a task one step at a time. The plan is to use a small local AI model with specialized Python services and an offline help library (RAG). It would be allowed to open a few approved local folders and applications. On websites, it would explain what the person is looking at, not click or navigate for them. Passwords would stay in a separate manager.
 

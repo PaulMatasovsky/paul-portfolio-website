@@ -4,24 +4,24 @@
 
 ## What I know
 
-| Item | Uncle's Windows PC | Mom's Mac |
+| Item | Windows PC | Mac |
 | --- | --- | --- |
-| Computer | Dell OptiPlex 5070, probably Small Form Factor; case still needs checking | Mac mini, reportedly bought new around 2025 |
+| Computer | Small-form-factor business desktop; case still needs checking | Recent Mac mini |
 | Operating system | Windows 11 | macOS; version unknown |
-| Processor | Intel Core i5-8500, 3.0 GHz | Chip not checked |
+| Processor | 6-core Intel Core i5 (8th generation) | Chip not checked |
 | Memory | 16 GB; module count and slots unknown | Not checked |
-| Graphics | Intel UHD 630 integrated graphics; 128 MB reported as reserved graphics memory | Not checked |
+| Graphics | Integrated Intel graphics | Not checked |
 | SSD and available storage | Not checked | Not checked |
 | Browser, speakers, microphone | Not checked | Not checked |
 | Screen/accessibility permissions | Not tested | Not tested |
 
 I'm not buying RAM or a graphics card yet. We talked about 32 GB as a possible comfortable target, but it isn't a requirement until we've measured the assistant on the existing 16 GB system. If we consider a graphics card, I'll first confirm the SFF case, slots, power supply, and clearance.
 
-## How my uncle uses his computer
+## How the Windows user works
 
-He mainly uses email and LibreOffice to type letters. LibreOffice is installed and pinned to the Windows taskbar. His most common needs are finding downloaded documents outside Downloads and getting oriented when Windows feels busy. He's been using computers for roughly the past dozen years, mostly for these familiar tasks. I want the helper to use his own wording and avoid unnecessary computer jargon.
+They mainly use email and LibreOffice to write letters. Their most common needs are finding downloaded documents outside Downloads and getting oriented when Windows feels busy. I want the helper to use their own wording and avoid unnecessary computer jargon.
 
-These observations are a starting point, not a completed usability survey. I've recorded [sample tasks and conversations](Uncle_Use_Cases_and_Conversation_Tests.md) separately.
+These observations are a starting point, not a completed usability survey. I've recorded [sample tasks and conversations](Everyday_Tasks_and_Conversation_Tests.md) separately.
 
 ## What I'll check next
 

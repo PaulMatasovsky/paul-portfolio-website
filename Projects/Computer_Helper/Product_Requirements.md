@@ -39,6 +39,6 @@ These are the things I want the finished helper to do. None of them should be tr
 
 It isn't enough for the program to respond. I need to see whether someone can find Help, ask a question, follow the next step, and stop or deny screen access without confusion.
 
-I'll test actual tasks with each person's permission. I'll record what works, what causes trouble, and what needs to change—without uploading private information to GitHub. See the [test plan](Roadmap_and_Test_Plan.md), [uncle's everyday examples](Uncle_Use_Cases_and_Conversation_Tests.md), and [security limits](Security_and_Privacy.md).
+I'll test actual tasks with each person's permission. I'll record what works, what causes trouble, and what needs to change—without uploading private information to GitHub. See the [test plan](Roadmap_and_Test_Plan.md), [everyday examples](Everyday_Tasks_and_Conversation_Tests.md), and [security limits](Security_and_Privacy.md).
 
 The current [Python starter](prototype/) does not meet these requirements yet. It's a starting point for testing the conversation and local knowledge search, not a finished assistant.
