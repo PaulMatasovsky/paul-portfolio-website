@@ -1,6 +1,6 @@
 # Computer Helper — Windows and macOS
 
-**Project status:** **In Progress** · **Activity:** Active (planning and untested Python starter)
+**Project status:** **In Progress** · **Activity:** Paused (on hold while I focus on Practice Data Migration; planning and untested Python starter)
 **AI classification:** **AI-led** · Updated October 28, 2026
 
 ## Why I'm building it

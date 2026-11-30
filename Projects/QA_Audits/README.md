@@ -1,6 +1,6 @@
 # QA Audits
 
-**Project status:** **In Progress** · **Activity:** Active (Website 2.5 regression test)  
+**Project status:** **In Progress** · **Activity:** Paused (Website 2.5 regression test)  
 **Approach:** Human-led testing, using my AI-led [QA Toolkit](https://github.com/PaulMatasovsky/qa-toolkit)
 
 This is where I keep the results of hands-on QA testing on my own projects. The QA Toolkit holds the blank templates and checklists. This folder holds what actually happened when I used them.
