@@ -1,0 +1,32 @@
+# BUG-002: No WCAG contrast
+
+## Details
+
+- **Date found / found by:** 12/01/26 Paul Matasovsky
+- **Project / version:** Protfolio Website v2.5
+- **Environment:** Production
+- **Browser / device / operating system:** Chrome, Firefox / Laptop, iPhone / Windows 11, IOS
+- **Found by:** REG-21
+
+## Impact
+
+- **Severity:** High
+- **Priority:** P1 
+- **How often:** Always
+
+## What Happened
+Text does not meet WCAG AA contrast: 4.5:1 for normal text, 3:1 for large text. 
+
+
+**Expected result:**
+High chontrast/high visibility when reading each page
+
+**Actual result:**
+Currently there is no difference in the navigation.
+
+## Resolution
+Need to add high contrast for the current page's name in the navigaton bar.
+
+- **Status:** New
+- **Fix notes:** 
+- **Retest date / result:** 
