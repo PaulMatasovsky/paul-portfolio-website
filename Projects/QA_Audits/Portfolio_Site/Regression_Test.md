@@ -82,5 +82,5 @@ See [Free Tools](https://github.com/PaulMatasovsky/qa-toolkit/blob/main/Referenc
 
 - **Overall status:** Fail
 - **Sections or items skipped, and why:**
-- **Retest needed:**
-- **Notes:** BUG-002 logged from REG-21. Will log ticket in ServiceNow, then fix problem.
+- **Retest needed:** REG-20 and REG-21 were retested on 12/02/26 after the fixes. Both pass.
+- **Notes:** BUG-001 logged from REG-20 and BUG-002 from REG-21. Both are fixed.
