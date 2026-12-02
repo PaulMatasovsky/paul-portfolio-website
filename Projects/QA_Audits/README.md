@@ -1,6 +1,6 @@
 # QA Audits
 
-**Project status:** **In Progress** · **Activity:** Paused (Website 2.5 regression test)  
+**Project status:** **In Progress** · **Activity:** Active (closing ServiceNow tickets)  
 **Approach:** Human-led testing, using my AI-led [QA Toolkit](https://github.com/PaulMatasovsky/qa-toolkit)
 
 This is where I keep the results of hands-on QA testing on my own projects. The QA Toolkit holds the blank templates and checklists. This folder holds what actually happened when I used them.
@@ -9,7 +9,7 @@ This is where I keep the results of hands-on QA testing on my own projects. The 
 
 | Audit | What was tested | Status | Results |
 |---|---|---|---|
-| Website 2.5 regression test | [paulmatasovsky.com](https://paulmatasovsky.com/) after the Website 2.5 redesign | **In Progress** | Not uploaded yet |
+| Website 2.5 smoke and regression test (December 1, 2026) | [paulmatasovsky.com](https://paulmatasovsky.com/) after the Website 2.5 redesign | **In Progress** | [Smoke test](Portfolio_Site/Smoke_Test.md): 15 pass, 1 fail. [Regression test](Portfolio_Site/Regression_Test.md): 26 pass, 2 fail, 5 N/A. Two bugs, [BUG-001](Portfolio_Site/Bugs/BUG-001.md) and [BUG-002](Portfolio_Site/Bugs/BUG-002.md), are fixed on the site; ServiceNow tickets are being logged. |
 
 ## How Each Audit Is Organized
 

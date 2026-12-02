@@ -48,7 +48,7 @@
 
 ## Accessibility
 
-See [Free Tools](../Reference/Free-Tools.md) for checkers that help with these items.
+See [Free Tools](https://github.com/PaulMatasovsky/qa-toolkit/blob/main/Reference/Free-Tools.md) for checkers that help with these items.
 
 | ID | Check | Result | Bug ID |
 |---|---|---|---|
@@ -80,7 +80,7 @@ See [Free Tools](../Reference/Free-Tools.md) for checkers that help with these i
 
 ## Result
 
-- **Overall status:** Pass 
+- **Overall status:** Fail
 - **Sections or items skipped, and why:**
 - **Retest needed:**
 - **Notes:** BUG-002 logged from REG-21. Will log ticket in ServiceNow, then fix problem.
