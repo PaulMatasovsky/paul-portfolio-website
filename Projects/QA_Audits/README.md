@@ -9,7 +9,7 @@ This is where I keep the results of hands-on QA testing on my own projects. The 
 
 | Audit | What was tested | Status | Results |
 |---|---|---|---|
-| Website 2.5 smoke and regression test (December 1, 2026) | [paulmatasovsky.com](https://paulmatasovsky.com/) after the Website 2.5 redesign | **In Progress** | [Smoke test](Portfolio_Site/Smoke_Test.md): 15 pass, 1 fail. [Regression test](Portfolio_Site/Regression_Test.md): 26 pass, 2 fail, 5 N/A. Two bugs, [BUG-001](Portfolio_Site/Bugs/BUG-001.md) and [BUG-002](Portfolio_Site/Bugs/BUG-002.md), are fixed and retested. I logged one of them in ServiceNow as a practice ticket and marked it resolved. |
+| Website 2.5 smoke and regression test (December 1, 2026) | [paulmatasovsky.com](https://paulmatasovsky.com/) after the Website 2.5 redesign | **In Progress** | [Smoke test](Portfolio_Site/Smoke_Test.md): 15 pass, 1 fail. [Regression test](Portfolio_Site/Regression_Test.md): 26 pass, 2 fail, 5 N/A. Two bugs, [BUG-001](Portfolio_Site/Bugs/BUG-001.md) and [BUG-002](Portfolio_Site/Bugs/BUG-002.md), are fixed and retested. I logged them together in ServiceNow as one practice incident (INC0010002) and marked it resolved. |
 
 ## How Each Audit Is Organized
 
