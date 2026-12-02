@@ -56,4 +56,4 @@
 
 - **Overall status:** Fail
 - **Items marked N/A or Blocked, and why:** N/A
-- **Notes:** SMK-12 failed. Need to add accessability underline or border for keyboard navigation.
+- **Notes:** SMK-12 failed. Need to add accessability underline or border for keyboard navigation. Fixed (BUG-001) and retested on 12/02/26: Pass.
